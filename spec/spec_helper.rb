@@ -1,6 +1,6 @@
 require 'simplecov'
 SimpleCov.start do
-  track_files("bin/*")
+  cover("bin/*")
   enable_coverage :branch
 end
 
