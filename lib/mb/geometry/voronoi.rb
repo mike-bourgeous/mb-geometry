@@ -1,3 +1,4 @@
+require 'libxml-ruby'
 require 'ruby_vor'
 
 require_relative 'voronoi/svg'
